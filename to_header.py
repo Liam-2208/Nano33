@@ -1,5 +1,6 @@
 # to_header.py
 # Usage: python to_header.py motion_int8.tflite arduino/tiny_motion_nano33/model_data.h g_motion_model
+# Liam-2208
 import sys
 
 data = open(sys.argv[1], "rb").read()
